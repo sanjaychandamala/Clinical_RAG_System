@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clinical RAG Copilot Demo | Sanjay Chandamala</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <div class="brand">Sanjay Chandamala</div>
+      <div class="nav-links">
+        <a href="#demo">Demo</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#stack">Tech Stack</a>
+        <a href="https://sanjaychandamala.github.io/" target="_blank">Portfolio</a>
+      </div>
+    </nav>
+
+    <section class="hero-content">
+      <div>
+        <p class="eyebrow">Generative AI • RAG • Healthcare AI</p>
+        <h1>Clinical RAG Copilot Demo</h1>
+        <p class="subtitle">
+          A production-style AI knowledge assistant that retrieves synthetic clinical policy content,
+          builds grounded context, and returns source-supported answers.
+        </p>
+        <div class="hero-actions">
+          <a href="#demo" class="btn primary">Try Demo</a>
+          <a href="docs/architecture.md" class="btn secondary">View Architecture</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="pulse"></div>
+        <h3>Enterprise AI Pattern</h3>
+        <p>RAG + Vector Search + API Layer + Evaluation + Responsible AI</p>
+        <div class="metric-grid">
+          <div><strong>RAG</strong><span>Retrieval</span></div>
+          <div><strong>LLM</strong><span>Grounding</span></div>
+          <div><strong>API</strong><span>FastAPI</span></div>
+          <div><strong>Eval</strong><span>Quality</span></div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section" id="demo">
+      <div class="section-title">
+        <p class="eyebrow">Interactive Demo</p>
+        <h2>Ask the Clinical Knowledge Copilot</h2>
+        <p>Select a sample question or type your own. This browser demo uses synthetic knowledge snippets.</p>
+      </div>
+
+      <div class="demo-layout">
+        <div class="question-panel">
+          <button class="sample-question">What should a clinician verify before discharge?</button>
+          <button class="sample-question">How does medication reconciliation work?</button>
+          <button class="sample-question">What happens when vitals are abnormal?</button>
+          <button class="sample-question">How should AI-generated clinical answers be governed?</button>
+        </div>
+
+        <div class="answer-panel">
+          <textarea id="questionInput" placeholder="Ask a clinical operations question..."></textarea>
+          <button id="askButton" class="btn primary full">Generate Grounded Answer</button>
+          <div id="answerBox" class="answer-box">
+            <p class="placeholder">Your answer will appear here with source references.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark" id="architecture">
+      <div class="section-title">
+        <p class="eyebrow">System Design</p>
+        <h2>Reference Architecture</h2>
+      </div>
+      <div class="architecture-grid">
+        <div class="arch-card">User Question</div>
+        <div class="arrow">→</div>
+        <div class="arch-card">FastAPI Gateway</div>
+        <div class="arrow">→</div>
+        <div class="arch-card">RAG Engine</div>
+        <div class="arrow">→</div>
+        <div class="arch-card">Knowledge Store</div>
+        <div class="arrow">→</div>
+        <div class="arch-card">Grounded Answer</div>
+      </div>
+    </section>
+
+    <section class="section" id="stack">
+      <div class="section-title">
+        <p class="eyebrow">Technical Stack</p>
+        <h2>Skills Demonstrated</h2>
+      </div>
+      <div class="stack-grid">
+        <span>Python</span><span>FastAPI</span><span>RAG</span><span>LLMs</span>
+        <span>Semantic Search</span><span>Vector DB Pattern</span><span>Healthcare AI</span><span>Evaluation</span>
+        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub Pages</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built by Sanjay Chandamala • Senior Gen AI / ML Engineer</p>
+    <p><a href="mailto:sanjaychandamala93@gmail.com">sanjaychandamala93@gmail.com</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
